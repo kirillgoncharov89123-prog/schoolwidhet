@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Настройка виджета</string>
+    <string name="widget_description">Школьное расписание и текущий урок</string>
+</resources>

@@ -1,0 +1,111 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widgetRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="14dp"
+    android:background="@drawable/widget_bg">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1.25"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/widgetDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Понедельник · 3 декабря"
+            android:textColor="#F0F0F2"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="РАСПИСАНИЕ"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="19sp" />
+
+        <LinearLayout
+            android:id="@+id/lessonRows"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginTop="8dp">
+
+            <TextView android:id="@+id/lesson1" style="@style/LessonRow" />
+            <TextView android:id="@+id/lesson2" style="@style/LessonRow" />
+            <TextView android:id="@+id/lesson3" style="@style/LessonRow" />
+            <TextView android:id="@+id/lesson4" style="@style/LessonRow" />
+            <TextView android:id="@+id/lesson5" style="@style/LessonRow" />
+            <TextView android:id="@+id/lesson6" style="@style/LessonRow" />
+            <TextView android:id="@+id/lesson7" style="@style/LessonRow" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="12dp"
+        android:background="#66FFFFFF" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.8"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="СЕЙЧАС УРОК"
+            android:textColor="#DADAE0"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/currentSubject"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Ожидание урока"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="21sp" />
+
+        <TextView
+            android:id="@+id/currentTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="13:50 – 14:30"
+            android:textColor="#F0F0F2"
+            android:textSize="14sp" />
+
+        <ProgressBar
+            android:id="@+id/lessonProgress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="7dp"
+            android:layout_marginTop="12dp"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="#D7D7DE"
+            android:progressBackgroundTint="#55808088" />
+
+        <TextView
+            android:id="@+id/progressLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:layout_marginTop="4dp"
+            android:text="0%"
+            android:textColor="#DADAE0"
+            android:textSize="11sp" />
+    </LinearLayout>
+</LinearLayout>
